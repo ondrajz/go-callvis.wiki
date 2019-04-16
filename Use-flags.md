@@ -1,4 +1,4 @@
-# Use flags
+
 Use package github.com/lightningnetwork/lnd as an example.
 
 Because the `main.go` is locate in `github.com/lightningnetwork/lnd/cmd/lncli`, so execute:
