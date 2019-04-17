@@ -96,6 +96,14 @@ Only packages defined in github.com/lightningnetwork/lnd will be shown, 3rd part
 >
 > https://github.com/TrueFurby/go-callvis
 
+## `-nointer` flag
+Internal calls of package `main` take too much space, they can be ignored with `-nointer` flag:
+```
+go-callvis -nostd -nointer -group pkg,type -limit github.com/lightningnetwork/lnd github.com/lightningnetwork/lnd/cmd/lncli
+```
+![image](https://user-images.githubusercontent.com/19926174/56259017-35176580-6104-11e9-9eb7-6cbbc8121f4b.png)
+
+
 ## `-ignore` flag
 
 Because package `lnrpc` takes too much space, `-ignore` flag can be used to ignore it：
