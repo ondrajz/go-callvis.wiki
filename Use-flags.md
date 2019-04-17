@@ -113,7 +113,7 @@ go-callvis -nostd -nointer -group pkg,type -limit github.com/lightningnetwork/ln
 
 ![](https://user-images.githubusercontent.com/19926174/56258890-b7ebf080-6103-11e9-9aa6-94dcd26a4754.png)
 
-But now, there are too less details, `-nointer` flag can be deleted to show more details inside package `main`
+But now, there are too few details, `-nointer` flag can be deleted to show more details inside package `main`
 
 ```
 go-callvis -nostd -group pkg,type -limit github.com/lightningnetwork/lnd -ignore github.com/lightningnetwork/lnd/lnrpc github.com/lightningnetwork/lnd/cmd/lncli
