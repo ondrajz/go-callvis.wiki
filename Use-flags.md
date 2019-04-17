@@ -87,7 +87,7 @@ Only show package from this package path:
 ```
 go-callvis -nostd -group pkg,type -limit github.com/lightningnetwork/lnd github.com/lightningnetwork/lnd/cmd/lncli
 ```
-Only packages defined in github.com/lightningnetwork/lnd will be shown, 3rd party packages like `grpc` will not be ignored.
+Only packages defined in github.com/lightningnetwork/lnd will be shown, 3rd party packages like `grpc, btcutil` will not be ignored.
 ![](https://user-images.githubusercontent.com/19926174/56258389-fc768c80-6101-11e9-85f7-3fd4690aab0a.png)
 
 > -limit string
