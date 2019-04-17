@@ -91,5 +91,16 @@ Only packages defined in github.com/lightningnetwork/lnd will be shown, 3rd part
 ![](https://user-images.githubusercontent.com/19926174/56258389-fc768c80-6101-11e9-85f7-3fd4690aab0a.png)
 
 > -limit string
+>
 >    Limit package paths to prefix. (separated by comma)
+>
 > https://github.com/TrueFurby/go-callvis
+
+## `-ignore` flag
+
+Because package `lnrpc` takes too much space, `-ignore` flag can be used to ignore it：
+```
+go-callvis -nostd -nointer -group pkg,type -limit github.com/lightningnetwork/lnd -ignore github.com/lightningnetwork/lnd/lnrpc github.com/lightningnetwork/lnd/cmd/lncli
+```
+
+![](https://user-images.githubusercontent.com/19926174/56258890-b7ebf080-6103-11e9-9aa6-94dcd26a4754.png)
